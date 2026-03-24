@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Project 3 Logos</title>
+
+<style>
+body{
+background:black;
+color:white;
+text-align:center;
+font-family:Arial;
+}
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+padding:20px;
+}
+
+.gallery img{
+width:250px;
+height:200px;
+object-fit:cover;
+border-radius:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Logo Design Collection</h1>
+
+<div class="gallery">
+
+<a href="images/project3-1.jpg" target="_blank">
+<img src="images/project3-1.jpg">
+</a>
+
+<a href="images/project3-2.jpg" target="_blank">
+<img src="images/project3-2.jpg">
+</a>
+
+<a href="images/project3-3.jpg" target="_blank">
+<img src="images/project3-3.jpg">
+</a>
+
+<a href="images/project3-4.jpg" target="_blank">
+<img src="images/project3-4.jpg">
+</a>
+
+</div>
+<!-- Popup -->
+<div id="popup" onclick="closeImage()">
+<img id="popup-img">
+</div>
+
+</body>
+</html>
